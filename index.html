@@ -18,7 +18,7 @@
   --ink-3:#8f8a80;
   --rule:#dedbd3;
   --accent:#a8781f;
-  --co-y:#d9a400; --co-b:#1f3f8f; --co-r:#b3261e;
+  --co-r:#b3261e;
   --f-serif:"Noto Serif Display","Noto Serif",Georgia,"Times New Roman",serif;
   --f-text:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"DM Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
@@ -66,11 +66,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .en{margin-top:.9rem;font-size:.92rem;color:var(--ink-3);font-weight:300;letter-spacing:.01em}
 .gap{height:1.6rem;flex:none}
 
-/* tricolor hairline: 2 : 1 : 1 */
-.tri{display:flex;width:64px;height:1px;margin:1.1rem auto 0}
-.tri i:nth-child(1){flex:2;background:var(--co-y)}
-.tri i:nth-child(2){flex:1;background:var(--co-b)}
-.tri i:nth-child(3){flex:1;background:var(--co-r)}
+/* blossom line: the pinks of the argavan (redbud) tree */
+.bloom{width:120px;height:2px;border-radius:2px;margin:1.3rem auto 0;background:linear-gradient(90deg,transparent,#f0a6c8 25%,#c2418f 50%,#8e4bb0 75%,transparent)}
 
 /* the seal you tap */
 .seal{
@@ -225,7 +222,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <div class="eyebrow">Once more</div>
   <div class="gap"></div>
   <p class="serif l1">A <span class="it">very, very</span> beautiful year.</p>
-  <div class="tri"><i></i><i></i><i></i></div>
+  <div class="bloom"></div>
   <button class="seal" data-focal aria-label="Continue"></button>
 </section>
 
