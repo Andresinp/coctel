@@ -107,7 +107,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* the poem */
 .poem{margin:1rem 0 0;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;font-size:clamp(1.15rem,5.2vw,1.9rem);line-height:2.35;font-weight:400}
 .poem span{display:block;white-space:nowrap}
-.poem + .en{margin-top:1.4rem;line-height:1.65}
 
 /* hint */
 .hint{
@@ -215,8 +214,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <button class="seal" data-focal aria-label="Continue"></button>
 </section>
 
-<!-- 3 · wish, again -->
+<!-- 3 · the small print -->
 <section class="scene" data-i="3">
+  <p class="en" style="margin:0;font-size:.8rem;color:var(--ink-2)">1 year less of life, but 1 year more of happiness.</p>
+  <button class="seal" data-focal aria-label="Continue"></button>
+</section>
+
+<!-- 4 · wish, again -->
+<section class="scene" data-i="4">
   <div class="eyebrow">Once more</div>
   <div class="gap"></div>
   <p class="serif l1">A <span class="it">very, very</span> beautiful year.</p>
@@ -224,8 +229,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <button class="seal" data-focal aria-label="Continue"></button>
 </section>
 
-<!-- 4 · the poem: Khayyam, rubai 66 (Foroughi–Ghani) -->
-<section class="scene" data-i="4">
+<!-- 5 · the poem: Khayyam, rubai 66 (Foroughi–Ghani) -->
+<section class="scene" data-i="5">
   <div class="eyebrow">Omar Khayyam</div>
   <p class="poem" lang="fa" dir="rtl">
     <span>این قافلهٔ عمر عجب می‌گذرد</span>
@@ -233,12 +238,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     <span>ساقی غم فردای حریفان چه خوری</span>
     <span>پیش آر پیاله را که شب می‌گذرد</span>
   </p>
-  <p class="en">How strangely life’s caravan passes by.<br>Seize the moment that passes in joy.<br>Why grieve, Saqi, for friends’ tomorrow?<br>Bring the cup, for the night is passing.</p>
   <button class="seal" data-focal aria-label="Continue" style="margin-top:2rem"></button>
 </section>
 
-<!-- 5 · the cocktail -->
-<section class="scene" data-i="5">
+<!-- 6 · the cocktail -->
+<section class="scene" data-i="6">
   <div class="eyebrow">And to celebrate, this is good for</div>
   <svg class="glass" viewBox="0 0 200 210" aria-hidden="true">
     <path class="drink" d="M38 50 L162 50 L100 112 Z"/>
@@ -253,8 +257,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <p class="en">— Andrés</p>
 </section>
 
-<!-- 6 · calendar -->
-<section class="scene last" data-i="6">
+<!-- 7 · calendar -->
+<section class="scene last" data-i="7">
   <div class="eyebrow">Good for one cocktail</div>
   <div class="gap" style="height:1rem"></div>
   <p class="serif l2">When shall we have it?</p>
